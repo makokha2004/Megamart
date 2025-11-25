@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Megamart</title>
+
+
+
+    {% load static %} 
+
+    <style>
+
+        h1{
+            text-align: center;
+            font-size: 50px;
+            color: blue;
+        }
+
+        h2{
+            text-align: center;
+            font-size: 40px;
+            color: blue;
+        }
+
+        img{
+            width: 280px;
+            height: 200px;
+        }
+    </style>
+
+
+</head>
+
+
+<body>
+
+    <h1> Welcome to Megamart</h1>
+
+    <a href="{% url 'about'%}">About</a>
+    <a href="{% url 'product' %}">Visit Products Page</a>
+
+
+
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi aspernatur quae maxime perspiciatis magni ut corporis voluptatibus odio sit sint facere quas accusantium, rerum illo omnis ea inventore alias suscipit!
+    Nam, dignissimos nulla? Commodi quae necessitatibus molestias! Sint earum quo iste, hic dignissimos fugit quaerat! Rerum, reprehenderit dicta. Qui voluptates eligendi veniam, aspernatur maxime voluptate ea eos soluta illum tempore!</p>
+
+    <h2>Our Products</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta vel iure officia itaque autem voluptas voluptatum quas fugiat esse quae sequi, nesciunt, dolorum labore aliquid illo non sunt provident iusto.
+    Explicabo expedita dolor consequatur harum eos optio ipsa, at laudantium tenetur repudiandae perferendis aspernatur possimus cum sed reiciendis veniam. Nostrum exercitationem laborum tenetur tempore voluptas iste porro enim nihil. Maiores?</p>
+    
+
+    <img src="{% static 'images/car7.png' %}" alt="">
+    <img src="{% static 'images/car1.png' %}" alt="">
+    <img src="{% static 'images/car2.png' %}" alt="">
+    <img src="{% static 'images/car3.png' %}" alt="">
+    <img src="{% static 'images/car4.png' %}" alt="">
+    <img src="{% static 'images/car5.png' %}" alt="">
+    <img src="{% static 'images/car6.png' %}" alt="">
+    <img src="{% static 'images/car8.png' %}" alt="">
+    <img src="{% static 'images/car9.png' %}" alt="">
+    <img src="{% static 'images/car10.png' %}" alt="">
+
+    
+
+
+
+    
+</body>
+</html>
